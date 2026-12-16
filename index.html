@@ -102,7 +102,7 @@ function monta(DIA){
   if(EMPE.addEventListener)EMPE.addEventListener('change',gira);else if(EMPE.addListener)EMPE.addListener(gira);
   function aplica(f){
     document.querySelectorAll('.vid').forEach(function(v){var src=v.getAttribute(f==='v'?'data-v':'data-h');
-      if(src&&v.getAttribute('src')!==src){var t=v.currentTime,tocar=!v.paused;v.pause();v.src=src;
+      if(src&&v.getAttribute('src')!==src){var t=v._zera?0:v.currentTime,tocar=!v._zera&&!v.paused;v._zera=false;v.pause();v.src=src;
         if(t>0.5||tocar)v.addEventListener('loadedmetadata',function(){if(t>0.5)v.currentTime=t;if(tocar){var r=v.play();if(r&&r.catch)r.catch(function(){})}},{once:true})}  // troca de formato continua do mesmo ponto
       v.classList.toggle('v',f==='v')});
     document.querySelectorAll('.fmt button').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.f===f))});
@@ -113,7 +113,7 @@ function monta(DIA){
   if(advvid&&ADVENTO.length){var box=document.getElementById('advep'),tit=document.getElementById('advtit');
     ADVENTO.forEach(function(x){if(!x.h)return;var b=document.createElement('button');b.type='button';b.textContent=x.botao||x.titulo;
       b.addEventListener('click',function(){[].forEach.call(box.children,function(o){o.setAttribute('aria-pressed',String(o===b))});tit.textContent=x.titulo;
-        advvid.setAttribute('data-h',U(x.h));advvid.setAttribute('data-v',U(x.v));advvid.pause();advvid.removeAttribute('src');aplica(fmtPadrao())});
+        advvid.setAttribute('data-h',U(x.h));advvid.setAttribute('data-v',U(x.v));advvid.pause();advvid._zera=true;advvid.removeAttribute('src');aplica(fmtPadrao())});
       b._id=x.id;box.appendChild(b)});
     // Abre no episódio de hoje (no sábado há também o de domingo); sem episódio de hoje, o último do dia publicado.
     var d=new Date(),hoje='advento-'+d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2),alvo=null;

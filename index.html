@@ -1,0 +1,184 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Áudios do dia</title>
+<style>:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;500;600&display=swap">
+<style>
+/* Layout: uma coluna com um player por áudio do dia; botões grandes para usar no carro; posição lembrada por áudio. */
+:root{
+  --bg:#FFFFFF; --surface:#F2F7FA; --fg:#001529; --muted:#4A5B6B; --line:#B2D0E1; --accent:#E98A00; --on-accent:#001529;
+  --font-body:"Poppins",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-num:"Bebas Neue","Arial Narrow",Impact,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#001529; --surface:#0A2238; --fg:#FFFFFF; --muted:#B2D0E1; --line:#1E3A52; --accent:#E98A00; --on-accent:#001529; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#001529; --surface:#0A2238; --fg:#FFFFFF; --muted:#B2D0E1; --line:#1E3A52; --accent:#E98A00; --on-accent:#001529; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:15px;line-height:1.5;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:24px 48px}
+.wrap{max-width:560px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
+header{display:flex;flex-direction:column;gap:2px}
+.eyebrow{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+h1{margin:0;font-size:30px;font-weight:600;line-height:1.15;text-wrap:balance}
+.date{font-family:var(--font-num);font-size:24px;letter-spacing:.05em;color:var(--accent)}
+.card[hidden]{display:none}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:12px}
+.card h2{margin:0;font-size:19px;font-weight:600;line-height:1.25;text-wrap:balance}
+.card p{margin:0;color:var(--muted);font-size:13.5px}
+.time{display:flex;justify-content:space-between;font-family:var(--font-num);font-size:21px;letter-spacing:.04em;font-variant-numeric:tabular-nums;color:var(--muted)}
+input[type=range]{width:100%;accent-color:var(--accent);height:28px}
+.ctrl{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px}
+.ctrl button{font:inherit;cursor:pointer;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--fg);min-height:54px;font-weight:600}
+.ctrl .skip{font-family:var(--font-num);font-size:23px;letter-spacing:.04em}
+.ctrl .play{width:76px;height:76px;border:none;background:var(--accent);color:var(--on-accent);display:grid;place-items:center}
+.play svg{width:30px;height:30px;fill:currentColor}
+button:focus-visible{outline:3px solid var(--fg);outline-offset:3px}
+.speed{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.speed button{font:inherit;font-size:13px;font-weight:600;cursor:pointer;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--muted);padding:8px 14px;min-height:40px}
+.speed button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.note{font-size:12.5px;color:var(--muted);margin:0}
+.vid{display:block;width:100%;border-radius:10px;background:#000}
+.vid.v{width:auto;max-width:100%;max-height:82vh;aspect-ratio:9/16;margin:0 auto}
+.fmt,.ep{justify-content:flex-start}
+/* Advento: cartões com a identidade do Guia de Oração do Advento 2026 (índigo, violeta, marfim, pêssego) */
+.adv{--surface:#221E52;--line:#3F3B8C;--fg:#FFFCE6;--muted:#D9D8E3;--accent:#FAD5A6;--on-accent:#221E52;color:var(--fg)}
+.adv h2{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;font-size:26px}
+.adv .eyebrow{color:#FAD5A6}
+.adv .ctrl button{color:#FFFCE6}
+.adv .speed button{color:#D9D8E3;border-color:#5C58A3}
+.adv .speed button[aria-pressed="true"]{background:#FAD5A6;color:#221E52;border-color:#FAD5A6}
+.advhead{display:flex;flex-direction:column;gap:2px;margin-top:8px}
+.advhead h2{margin:0;font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;font-size:30px;color:#3F3B8C}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .advhead h2{color:#FAD5A6}}
+:root[data-theme="dark"] .advhead h2{color:#FAD5A6}
+.card a{color:inherit}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&display=swap">
+
+</head><body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Para ouvir no caminho</div>
+    <h1>Áudios do dia</h1>
+    <div class="date" id="date"></div>
+  </header>
+  <div id="videos" style="display:flex;flex-direction:column;gap:20px"></div>
+  <p class="note" id="aviso" hidden></p>
+  <div id="players"></div>
+  <p class="note">Quando um áudio termina, o seguinte começa sozinho. A posição de cada um fica salva neste aparelho.</p>
+</div>
+
+<script>
+(function(){
+  // Dados do dia em dia.json (ou dias/AAAA-MM-DD.json com ?d=AAAA-MM-DD), gerado por scripts/publica_dia.py.
+  // A mídia fica no Cloudflare R2 (bucket audios-do-dia), com chaves por data; o R2 aceita Range, então pular funciona direto.
+  var q=/[?&]d=(\d{4}-\d{2}-\d{2})/.exec(location.search);
+  fetch(q?'dias/'+q[1]+'.json':'dia.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw r.status;return r.json()})
+    .then(monta).catch(function(){var n=document.getElementById('aviso');n.hidden=false;n.textContent='Não consegui carregar os áudios do dia. Tente de novo em instantes.'});
+
+function monta(DIA){
+  var R=DIA.base;function U(k){return k?(/^https?:/.test(k)?k:R+k):''}
+  var ADVENTO=(DIA.advento||[]);
+  ADVENTO.forEach(function(x){x.adv=true;x.key='adv:'+x.id});
+  document.getElementById('date').textContent=DIA.data;
+  // Cartões de vídeo: devocional, podcast e Advento (com um botão por episódio).
+  var vbox=document.getElementById('videos');
+  (DIA.videos||[]).forEach(function(x){
+    var c=document.createElement('section');c.className='card'+(x.adv?' adv':'');c.setAttribute('aria-label',x.rotulo||x.titulo);
+    c.innerHTML='<div class="eyebrow"></div><h2></h2><p></p>'+(x.adv?'<div class="speed ep" role="group" aria-label="Episódio do Advento" id="advep"></div>':'')+
+      '<div class="speed fmt" role="group" aria-label="Formato do vídeo"><button type="button" data-f="v">Vertical</button><button type="button" data-f="h">Horizontal</button></div>'+
+      '<video class="vid" controls playsinline preload="metadata"></video>';
+    c.querySelector('.eyebrow').textContent=x.tipo;c.querySelector('h2').textContent=x.titulo;c.querySelector('p').textContent=x.desc||'';
+    var v=c.querySelector('video');
+    if(x.adv){v.id='advvid';c.querySelector('h2').id='advtit'}else{v.setAttribute('data-h',U(x.h));v.setAttribute('data-v',U(x.v))}
+    vbox.appendChild(c)});
+  // Vídeos: vertical (reels) por padrão no celular, horizontal na tela larga; a escolha fica salva neste aparelho.
+  // Celular ou tablet em pé (tela de toque, retrato) ou janela estreita: vertical. Computador ou celular deitado: horizontal.
+  var EMPE=window.matchMedia('(pointer:coarse) and (orientation:portrait), (max-width:700px)');
+  function fmtPadrao(){var s=null;try{s=localStorage.getItem('formato')}catch(e){}return s||(EMPE.matches?'v':'h')}
+  function gira(){var s=null;try{s=localStorage.getItem('formato')}catch(e){}if(!s)aplica(EMPE.matches?'v':'h')}
+  if(EMPE.addEventListener)EMPE.addEventListener('change',gira);else if(EMPE.addListener)EMPE.addListener(gira);
+  function aplica(f){
+    document.querySelectorAll('.vid').forEach(function(v){var src=v.getAttribute(f==='v'?'data-v':'data-h');
+      if(src&&v.getAttribute('src')!==src){var t=v.currentTime,tocar=!v.paused;v.pause();v.src=src;
+        if(t>0.5||tocar)v.addEventListener('loadedmetadata',function(){if(t>0.5)v.currentTime=t;if(tocar){var r=v.play();if(r&&r.catch)r.catch(function(){})}},{once:true})}  // troca de formato continua do mesmo ponto
+      v.classList.toggle('v',f==='v')});
+    document.querySelectorAll('.fmt button').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.f===f))});
+  }
+  document.querySelectorAll('.fmt button').forEach(function(b){b.addEventListener('click',function(){try{localStorage.setItem('formato',b.dataset.f)}catch(e){}aplica(b.dataset.f)})});
+  // Vídeo do Advento: um botão por episódio (o de hoje abre marcado); troca o arquivo sem perder o formato escolhido.
+  var advvid=document.getElementById('advvid');
+  if(advvid&&ADVENTO.length){var box=document.getElementById('advep'),tit=document.getElementById('advtit');
+    ADVENTO.forEach(function(x){if(!x.h)return;var b=document.createElement('button');b.type='button';b.textContent=x.botao||x.titulo;
+      b.addEventListener('click',function(){[].forEach.call(box.children,function(o){o.setAttribute('aria-pressed',String(o===b))});tit.textContent=x.titulo;
+        advvid.setAttribute('data-h',U(x.h));advvid.setAttribute('data-v',U(x.v));advvid.pause();advvid.removeAttribute('src');aplica(fmtPadrao())});
+      b._id=x.id;box.appendChild(b)});
+    // Abre no episódio de hoje (no sábado há também o de domingo); sem episódio de hoje, o último do dia publicado.
+    var d=new Date(),hoje='advento-'+d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2),alvo=null;
+    [].forEach.call(box.children,function(b){if(b._id===hoje)alvo=b});
+    (alvo||box.lastChild).click()}
+  aplica(fmtPadrao());
+  function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
+  function set(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+  function fmt(s){s=Math.max(0,Math.floor(s||0));var m=Math.floor(s/60),r=s%60;return m+':'+(r<10?'0':'')+r}
+  var PLAY='<path d="M7 4.5v15l13-7.5z"/>',PAUSE='<path d="M6 4h4.5v16H6zM13.5 4H18v16h-4.5z"/>';
+  var root=document.getElementById('players'),players=[];
+  root.style.cssText='display:flex;flex-direction:column;gap:16px';
+  var rate=+(get('dia:rate')||1);
+  (DIA.audios||[]).concat(ADVENTO).forEach(function(x,k){
+    var key=x.key||('dia:'+DIA.chave+':'+x.id);
+    if(x.adv&&!root.querySelector('.advhead')){var hd=document.createElement('div');hd.className='advhead';
+      hd.innerHTML='<div class="eyebrow">Guia de Oração · IPALPHA · 29/11 a 25/12</div><h2>Advento</h2><p class="note">Dias anteriores: <a href="https://deoliveiradiego.github.io/advento-2026/" target="_blank" rel="noopener" style="color:inherit">deoliveiradiego.github.io/advento-2026</a></p>';root.appendChild(hd)}
+    var c=document.createElement('section');c.className='card'+(x.adv?' adv':'');c.setAttribute('aria-label',x.titulo);
+    c.innerHTML='<div class="eyebrow"></div><h2></h2><p></p>'+
+      '<input type="range" min="0" max="1" step="1" value="0">'+
+      '<div class="time"><span class="cur">0:00</span><span class="tot">–:––</span></div>'+
+      '<div class="ctrl"><button type="button" class="skip back">−15</button>'+
+      '<button type="button" class="play" aria-label="Tocar"><svg viewBox="0 0 24 24">'+PLAY+'</svg></button>'+
+      '<button type="button" class="skip fwd">+30</button></div>'+
+      '<audio preload="metadata"></audio>';
+    c.querySelector('.eyebrow').textContent=x.tipo;c.querySelector('h2').textContent=x.titulo;c.querySelector('p').textContent=x.sub||'';
+    var a=c.querySelector('audio'),seek=c.querySelector('input'),cur=c.querySelector('.cur'),tot=c.querySelector('.tot'),btn=c.querySelector('.play'),svg=btn.querySelector('svg');
+    seek.id='seek-'+x.id;seek.setAttribute('aria-label','Posição em '+x.titulo);
+    c.querySelector('.back').setAttribute('aria-label','Voltar 15 segundos');c.querySelector('.fwd').setAttribute('aria-label','Avançar 30 segundos');
+    a.src=U(x.src);
+    var p={a:a,x:x};players.push(p);
+    function render(){if(document.activeElement!==seek)seek.value=a.currentTime;cur.textContent=fmt(a.currentTime)}
+    function go(t){a.currentTime=Math.min(Math.max(0,t),(a.duration||1)-0.5);render();set(key,String(a.currentTime))}
+    p.toggle=function(){if(a.paused){players.forEach(function(o){if(o!==p)o.a.pause()});var r=a.play();if(r&&r.catch)r.catch(function(){})}else a.pause()};
+    btn.addEventListener('click',p.toggle);
+    c.querySelector('.back').addEventListener('click',function(){go(a.currentTime-15)});
+    c.querySelector('.fwd').addEventListener('click',function(){go(a.currentTime+30)});
+    seek.addEventListener('input',function(){cur.textContent=fmt(+seek.value)});
+    seek.addEventListener('change',function(){go(+seek.value)});
+    a.addEventListener('loadedmetadata',function(){seek.max=Math.floor(a.duration);tot.textContent=fmt(a.duration);
+      var s=+(get(key)||0);if(s>3&&s<a.duration-3)a.currentTime=s;a.playbackRate=rate;render()});
+    a.addEventListener('play',function(){svg.innerHTML=PAUSE;btn.setAttribute('aria-label','Pausar');a.playbackRate=rate;
+      if('mediaSession' in navigator)try{navigator.mediaSession.metadata=new MediaMetadata({title:x.titulo,artist:x.tipo,album:'Áudios do dia'})}catch(e){}});
+    a.addEventListener('pause',function(){svg.innerHTML=PLAY;btn.setAttribute('aria-label','Tocar');set(key,String(a.currentTime))});
+    var n=0;a.addEventListener('timeupdate',function(){render();if(++n%20===0)set(key,String(a.currentTime))});
+    a.addEventListener('ended',function(){set(key,'0');var nx=players[k+1];if(nx){nx.a.currentTime=0;nx.toggle()}});
+    root.appendChild(c);
+  });
+  var sp=document.createElement('div');sp.className='speed';sp.setAttribute('role','group');sp.setAttribute('aria-label','Velocidade');
+  [1,1.15,1.3,1.5].forEach(function(r){var b=document.createElement('button');b.type='button';b.id='rate-'+String(r).replace('.','');
+    b.textContent=String(r).replace('.',',')+'×';b.dataset.r=r;b.addEventListener('click',function(){setRate(r)});sp.appendChild(b)});
+  root.appendChild(sp);
+  function setRate(r){rate=r;set('dia:rate',String(r));players.forEach(function(p){p.a.playbackRate=r});
+    [].forEach.call(sp.children,function(b){b.setAttribute('aria-pressed',String(+b.dataset.r===r))})}
+  setRate(rate);
+  if('mediaSession' in navigator)try{
+    var now=function(){return players.filter(function(p){return !p.a.paused})[0]||players[0]};
+    navigator.mediaSession.setActionHandler('play',function(){now().toggle()});
+    navigator.mediaSession.setActionHandler('pause',function(){players.forEach(function(p){p.a.pause()})});
+    navigator.mediaSession.setActionHandler('seekbackward',function(){var p=now();p.a.currentTime=Math.max(0,p.a.currentTime-15)});
+    navigator.mediaSession.setActionHandler('seekforward',function(){var p=now();p.a.currentTime+=30});
+    navigator.mediaSession.setActionHandler('nexttrack',function(){var i=players.indexOf(now());if(players[i+1]){players[i].a.pause();players[i+1].toggle()}});
+    navigator.mediaSession.setActionHandler('previoustrack',function(){var i=players.indexOf(now());if(i>0){players[i].a.pause();players[i-1].toggle()}});
+  }catch(e){}
+}
+})();
+</script>
+</body></html>

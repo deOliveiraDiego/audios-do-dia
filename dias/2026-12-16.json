@@ -1,0 +1,82 @@
+{
+ "data": "Quarta, 16 de dezembro",
+ "chave": "2026-12-16",
+ "base": "https://pub-1d2e2752c8184bfba6214e27e9463201.r2.dev/",
+ "publicado": "2026-12-16T18:11:23-03:00",
+ "videos": [
+  {
+   "id": "devocional",
+   "rotulo": "Devocional em vídeo",
+   "tipo": "Vídeo · devocional completo",
+   "titulo": "Até que ele venha",
+   "desc": "Com os louvores e a pregação do culto da noite. Versículos, falas do pregador e oração acendem conforme são lidos.",
+   "h": "2026-12-16/devocional-horizontal.mp4",
+   "v": "2026-12-16/devocional-vertical.mp4"
+  },
+  {
+   "id": "podcast",
+   "rotulo": "Podcast em vídeo",
+   "tipo": "Vídeo · podcast completo",
+   "titulo": "A OpenAI e mais um problema de US$ 1 milhão, a escala 5x2 começa e o Brasil fica fora da declaração do G20",
+   "desc": "Os números, as empresas e as pessoas citadas aparecem na tela conforme a conversa anda, com o nome de quem está falando no canto.",
+   "h": "2026-12-16/podcast-horizontal.mp4",
+   "v": "2026-12-16/podcast-vertical.mp4"
+  },
+  {
+   "id": "advento",
+   "adv": true,
+   "rotulo": "Advento em vídeo",
+   "tipo": "Vídeo · Advento",
+   "titulo": "Chave de Davi",
+   "desc": "Salmo, leitura, antífona e orações acendem conforme são lidos, na identidade da IPALPHA com as ilustrações do guia."
+  }
+ ],
+ "audios": [
+  {
+   "id": "devocional",
+   "tipo": "Devocional · Campus Tamboré · 1 Coríntios 11.23–26",
+   "titulo": "Até que ele venha",
+   "sub": "Parte 3 de 3 do culto da noite no terceiro domingo do Advento: a Santa Ceia que liga a manjedoura à cruz, a grande multidão de Apocalipse 7 e a bênção. Com os louvores do coral e trechos do culto.",
+   "src": "2026-12-16/devocional.mp3"
+  },
+  {
+   "id": "podcast",
+   "tipo": "Podcast · IA, política e mundo",
+   "titulo": "A OpenAI e mais um problema de US$ 1 milhão, a escala 5x2 começa e o Brasil fica fora da declaração do G20",
+   "sub": "Cinco blocos de IA, quatro de política e quatro do Brasil e do mundo. Com a Conjectura de Beal, o Nubank para IAs, o recrutamento russo com IA, o Marco da IA e as demissões na Europa, a 5x2 valendo, a PF no Ibaneis, a Lei da Dosimetria, a maratona do Senado, o fim do G20, o bloco com México e Canadá, Cuba e Haiti.",
+   "src": "2026-12-16/podcast.mp3"
+  }
+ ],
+ "advento": [
+  {
+   "id": "advento-guia-membros",
+   "botao": "Para os membros",
+   "tipo": "Advento · Versão para os membros",
+   "titulo": "O Guia de Oração do Advento (para a igreja)",
+   "sub": "Versão institucional da apresentação, para mostrar ao Pr. Guilherme e enviar aos membros: o guia, a liturgia diária e a proposta dos áudios, sem a nossa rotina.",
+   "src": "guias/advento-guia-membros.mp3",
+   "h": "guias/advento-guia-membros-horizontal.mp4",
+   "v": "guias/advento-guia-membros-vertical.mp4"
+  },
+  {
+   "id": "advento-guia",
+   "botao": "Como funciona",
+   "tipo": "Advento · Como vai funcionar",
+   "titulo": "O Guia de Oração do Advento",
+   "sub": "O que é o Advento, como o guia funciona (liturgia diária, antífonas, catecismo e exame semanal) e a nossa dinâmica de um episódio por dia até o Natal.",
+   "src": "guias/advento-guia.mp3",
+   "h": "guias/advento-guia-horizontal.mp4",
+   "v": "guias/advento-guia-vertical.mp4"
+  },
+  {
+   "id": "advento-2026-12-16",
+   "botao": "Chave de Davi",
+   "tipo": "Advento · Dia 18 · Quarta, 16/12",
+   "titulo": "Chave de Davi",
+   "sub": "Salmo 40.1–10 e Lucas 4.14–30: na sinagoga de Nazaré, Jesus lê Isaías, \"libertação aos cativos\", e diz \"Hoje, se cumpriu a Escritura\"; o salmo já dizia \"no rolo do livro está escrito a meu respeito\". Antífona Chave de Davi, Heidelberg 40 e orações.",
+   "src": "2026-12-16/advento.mp3",
+   "h": "2026-12-16/advento-horizontal.mp4",
+   "v": "2026-12-16/advento-vertical.mp4"
+  }
+ ]
+}

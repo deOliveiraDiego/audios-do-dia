@@ -85,7 +85,8 @@ function monta(DIA){
   document.getElementById('date').textContent=DIA.data;
   // Cartões de vídeo: devocional, podcast e Advento (com um botão por episódio).
   var vbox=document.getElementById('videos');
-  (DIA.videos||[]).forEach(function(x){
+  // Teste opcional: cartão "Tudo junto" (devocional, Advento e podcast num vídeo só), só quando o JSON do dia tem "juntos".
+  (DIA.juntos&&DIA.juntos.h?[DIA.juntos]:[]).concat(DIA.videos||[]).forEach(function(x){
     var c=document.createElement('section');c.className='card'+(x.adv?' adv':'');c.setAttribute('aria-label',x.rotulo||x.titulo);
     c.innerHTML='<div class="eyebrow"></div><h2></h2><p></p>'+(x.adv?'<div class="speed ep" role="group" aria-label="Episódio do Advento" id="advep"></div>':'')+
       '<div class="speed fmt" role="group" aria-label="Formato do vídeo"><button type="button" data-f="v">Vertical</button><button type="button" data-f="h">Horizontal</button></div>'+

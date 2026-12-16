@@ -3,6 +3,15 @@
  "chave": "2026-12-16",
  "base": "https://pub-1d2e2752c8184bfba6214e27e9463201.r2.dev/",
  "publicado": "2026-12-16T18:11:23-03:00",
+ "juntos": {
+  "id": "juntos",
+  "rotulo": "Tudo junto em vídeo",
+  "tipo": "Vídeo · tudo junto (teste)",
+  "titulo": "Tudo junto (teste)",
+  "desc": "Devocional, Advento e podcast em sequência num vídeo só, 32 min.",
+  "h": "2026-12-16/juntos-horizontal.mp4",
+  "v": "2026-12-16/juntos-vertical.mp4"
+ },
  "videos": [
   {
    "id": "devocional",

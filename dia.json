@@ -1,59 +1,50 @@
 {
- "data": "Quarta, 16 de dezembro",
- "chave": "2026-12-16",
+ "data": "Quinta, 17 de dezembro",
+ "chave": "2026-12-17",
  "base": "https://pub-1d2e2752c8184bfba6214e27e9463201.r2.dev/",
- "publicado": "2026-12-16T18:11:23-03:00",
- "juntos": {
-  "id": "juntos",
-  "rotulo": "Tudo junto em vídeo",
-  "tipo": "Vídeo · tudo junto (teste)",
-  "titulo": "Tudo junto (teste)",
-  "desc": "Devocional, Advento e podcast em sequência num vídeo só, 32 min.",
-  "h": "2026-12-16/juntos-horizontal.mp4",
-  "v": "2026-12-16/juntos-vertical.mp4"
- },
+ "publicado": "2026-12-17T06:35:39-03:00",
  "videos": [
   {
    "id": "devocional",
    "rotulo": "Devocional em vídeo",
    "tipo": "Vídeo · devocional completo",
-   "titulo": "Até que ele venha",
-   "desc": "Com os louvores e a pregação do culto da noite. Versículos, falas do pregador e oração acendem conforme são lidos.",
-   "h": "2026-12-16/devocional-horizontal.mp4",
-   "v": "2026-12-16/devocional-vertical.mp4"
+   "titulo": "A genealogia que a gente pula",
+   "desc": "Com os louvores e a pregação do culto da manhã. Versículos, falas do pregador e oração acendem conforme são lidos.",
+   "h": "2026-12-17/devocional-horizontal.mp4",
+   "v": "2026-12-17/devocional-vertical.mp4"
   },
   {
    "id": "podcast",
    "rotulo": "Podcast em vídeo",
    "tipo": "Vídeo · podcast completo",
-   "titulo": "A OpenAI e mais um problema de US$ 1 milhão, a escala 5x2 começa e o Brasil fica fora da declaração do G20",
+   "titulo": "A Nvidia para de vender chips à China, o caso Deltan no TSE e a primavera mais chuvosa em 29 anos",
    "desc": "Os números, as empresas e as pessoas citadas aparecem na tela conforme a conversa anda, com o nome de quem está falando no canto.",
-   "h": "2026-12-16/podcast-horizontal.mp4",
-   "v": "2026-12-16/podcast-vertical.mp4"
+   "h": "2026-12-17/podcast-horizontal.mp4",
+   "v": "2026-12-17/podcast-vertical.mp4"
   },
   {
    "id": "advento",
    "adv": true,
    "rotulo": "Advento em vídeo",
    "tipo": "Vídeo · Advento",
-   "titulo": "Chave de Davi",
+   "titulo": "Sol Nascente",
    "desc": "Salmo, leitura, antífona e orações acendem conforme são lidos, na identidade da IPALPHA com as ilustrações do guia."
   }
  ],
  "audios": [
   {
    "id": "devocional",
-   "tipo": "Devocional · Campus Tamboré · 1 Coríntios 11.23–26",
-   "titulo": "Até que ele venha",
-   "sub": "Parte 3 de 3 do culto da noite no terceiro domingo do Advento: a Santa Ceia que liga a manjedoura à cruz, a grande multidão de Apocalipse 7 e a bênção. Com os louvores do coral e trechos do culto.",
-   "src": "2026-12-16/devocional.mp3"
+   "tipo": "Devocional · Campus Alpha · Mateus 1.1–17",
+   "titulo": "A genealogia que a gente pula",
+   "sub": "Parte 1 de 3 da pregação do culto da manhã, no terceiro domingo do Advento: por que Mateus abre o evangelho com uma lista de nomes, os três blocos de catorze gerações e Abraão, o pai da fé que resolveu sozinho e mentiu. Com os louvores do culto e trechos na voz do pregador.",
+   "src": "2026-12-17/devocional.mp3"
   },
   {
    "id": "podcast",
    "tipo": "Podcast · IA, política e mundo",
-   "titulo": "A OpenAI e mais um problema de US$ 1 milhão, a escala 5x2 começa e o Brasil fica fora da declaração do G20",
-   "sub": "Cinco blocos de IA, quatro de política e quatro do Brasil e do mundo. Com a Conjectura de Beal, o Nubank para IAs, o recrutamento russo com IA, o Marco da IA e as demissões na Europa, a 5x2 valendo, a PF no Ibaneis, a Lei da Dosimetria, a maratona do Senado, o fim do G20, o bloco com México e Canadá, Cuba e Haiti.",
-   "src": "2026-12-16/podcast.mp3"
+   "titulo": "A Nvidia para de vender chips à China, o caso Deltan no TSE e a primavera mais chuvosa em 29 anos",
+   "sub": "Cinco blocos de IA, quatro de política e quatro do Brasil e do mundo. Com os chips da Nvidia, o acordo de US$ 1 bilhão do Google, o Muse Voz da Meta, os 43 mil agentes da Anthropic, o caso Deltan, as big techs, o Desenrola 3.0, a chuva e a seca recordes, o Enamed, o Zelensky, a ONU e o Epstein.",
+   "src": "2026-12-17/podcast.mp3"
   }
  ],
  "advento": [
@@ -78,14 +69,14 @@
    "v": "guias/advento-guia-vertical.mp4"
   },
   {
-   "id": "advento-2026-12-16",
-   "botao": "Chave de Davi",
-   "tipo": "Advento · Dia 18 · Quarta, 16/12",
-   "titulo": "Chave de Davi",
-   "sub": "Salmo 40.1–10 e Lucas 4.14–30: na sinagoga de Nazaré, Jesus lê Isaías, \"libertação aos cativos\", e diz \"Hoje, se cumpriu a Escritura\"; o salmo já dizia \"no rolo do livro está escrito a meu respeito\". Antífona Chave de Davi, Heidelberg 40 e orações.",
-   "src": "2026-12-16/advento.mp3",
-   "h": "2026-12-16/advento-horizontal.mp4",
-   "v": "2026-12-16/advento-vertical.mp4"
+   "id": "advento-2026-12-17",
+   "botao": "Sol Nascente",
+   "tipo": "Advento · Dia 19 · Quinta, 17/12",
+   "titulo": "Sol Nascente",
+   "sub": "Salmo 107.23–30 e Lucas 5.1–11: junto ao lago, Simão lança as redes \"sob a tua palavra\" e ouve \"Não temas; doravante serás pescador de homens\"; o salmo canta o Senhor que acalma o mar e leva ao desejado porto. Antífona Sol Nascente, Heidelberg 41 e orações.",
+   "src": "2026-12-17/advento.mp3",
+   "h": "2026-12-17/advento-horizontal.mp4",
+   "v": "2026-12-17/advento-vertical.mp4"
   }
  ]
 }

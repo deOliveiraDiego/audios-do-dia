@@ -1,33 +1,33 @@
 {
- "data": "Quinta, 17 de dezembro",
- "chave": "2026-12-17",
+ "data": "Sexta, 18 de dezembro",
+ "chave": "2026-12-18",
  "base": "https://pub-1d2e2752c8184bfba6214e27e9463201.r2.dev/",
- "publicado": "2026-12-17T06:35:39-03:00",
+ "publicado": "2026-12-18T06:37:31-03:00",
  "videos": [
   {
    "id": "devocional",
    "rotulo": "Devocional em vídeo",
    "tipo": "Vídeo · devocional completo",
-   "titulo": "A genealogia que a gente pula",
+   "titulo": "A graça é escandalosa",
    "desc": "Com os louvores e a pregação do culto da manhã. Versículos, falas do pregador e oração acendem conforme são lidos.",
-   "h": "2026-12-17/devocional-horizontal.mp4",
-   "v": "2026-12-17/devocional-vertical.mp4"
+   "h": "2026-12-18/devocional-horizontal.mp4",
+   "v": "2026-12-18/devocional-vertical.mp4"
   },
   {
    "id": "podcast",
    "rotulo": "Podcast em vídeo",
    "tipo": "Vídeo · podcast completo",
-   "titulo": "A Nvidia para de vender chips à China, o caso Deltan no TSE e a primavera mais chuvosa em 29 anos",
+   "titulo": "Quatro estados processam as gigantes da IA, o ioiô do Deltan e a derrota de Trump no caso Epstein",
    "desc": "Os números, as empresas e as pessoas citadas aparecem na tela conforme a conversa anda, com o nome de quem está falando no canto.",
-   "h": "2026-12-17/podcast-horizontal.mp4",
-   "v": "2026-12-17/podcast-vertical.mp4"
+   "h": "2026-12-18/podcast-horizontal.mp4",
+   "v": "2026-12-18/podcast-vertical.mp4"
   },
   {
    "id": "advento",
    "adv": true,
    "rotulo": "Advento em vídeo",
    "tipo": "Vídeo · Advento",
-   "titulo": "Sol Nascente",
+   "titulo": "Rei das Nações",
    "desc": "Salmo, leitura, antífona e orações acendem conforme são lidos, na identidade da IPALPHA com as ilustrações do guia."
   }
  ],
@@ -35,16 +35,16 @@
   {
    "id": "devocional",
    "tipo": "Devocional · Campus Alpha · Mateus 1.1–17",
-   "titulo": "A genealogia que a gente pula",
-   "sub": "Parte 1 de 3 da pregação do culto da manhã, no terceiro domingo do Advento: por que Mateus abre o evangelho com uma lista de nomes, os três blocos de catorze gerações e Abraão, o pai da fé que resolveu sozinho e mentiu. Com os louvores do culto e trechos na voz do pregador.",
-   "src": "2026-12-17/devocional.mp3"
+   "titulo": "A graça é escandalosa",
+   "sub": "Parte 2 de 3 da pregação do culto da manhã, no terceiro domingo do Advento: Jacó, o enganador, Judá e Tamar, Raabe e Rute, gente que Mateus fez questão de pôr na família de Jesus. Com os louvores do culto e trechos na voz do pregador.",
+   "src": "2026-12-18/devocional.mp3"
   },
   {
    "id": "podcast",
    "tipo": "Podcast · IA, política e mundo",
-   "titulo": "A Nvidia para de vender chips à China, o caso Deltan no TSE e a primavera mais chuvosa em 29 anos",
-   "sub": "Cinco blocos de IA, quatro de política e quatro do Brasil e do mundo. Com os chips da Nvidia, o acordo de US$ 1 bilhão do Google, o Muse Voz da Meta, os 43 mil agentes da Anthropic, o caso Deltan, as big techs, o Desenrola 3.0, a chuva e a seca recordes, o Enamed, o Zelensky, a ONU e o Epstein.",
-   "src": "2026-12-17/podcast.mp3"
+   "titulo": "Quatro estados processam as gigantes da IA, o ioiô do Deltan e a derrota de Trump no caso Epstein",
+   "sub": "Cinco blocos de IA, quatro de política e quatro do Brasil e do mundo. Com o processo contra nove empresas de IA, o Gemini Titanium, o Claude que apagou as provas, a produtividade sem aumento de salário, o caso Deltan, o Orçamento de 2027, o caso Master, o veto derrubado do Epstein, a multa do TikTok, o PIB de 0,7% e o giro do mundo.",
+   "src": "2026-12-18/podcast.mp3"
   }
  ],
  "advento": [
@@ -69,14 +69,14 @@
    "v": "guias/advento-guia-vertical.mp4"
   },
   {
-   "id": "advento-2026-12-17",
-   "botao": "Sol Nascente",
-   "tipo": "Advento · Dia 19 · Quinta, 17/12",
-   "titulo": "Sol Nascente",
-   "sub": "Salmo 107.23–30 e Lucas 5.1–11: junto ao lago, Simão lança as redes \"sob a tua palavra\" e ouve \"Não temas; doravante serás pescador de homens\"; o salmo canta o Senhor que acalma o mar e leva ao desejado porto. Antífona Sol Nascente, Heidelberg 41 e orações.",
-   "src": "2026-12-17/advento.mp3",
-   "h": "2026-12-17/advento-horizontal.mp4",
-   "v": "2026-12-17/advento-vertical.mp4"
+   "id": "advento-2026-12-18",
+   "botao": "Rei das Nações",
+   "tipo": "Advento · Dia 20 · Sexta, 18/12",
+   "titulo": "Rei das Nações",
+   "sub": "Salmo 30 e Lucas 7.11–17: à porta de Naim, Jesus diz à viúva \"Não chores!\" e ao filho morto \"Jovem, eu te mando: levanta-te!\"; o salmo canta \"ao anoitecer, pode vir o choro, mas a alegria vem pela manhã\". Antífona Rei das Nações, Heidelberg 42 e orações.",
+   "src": "2026-12-18/advento.mp3",
+   "h": "2026-12-18/advento-horizontal.mp4",
+   "v": "2026-12-18/advento-vertical.mp4"
   }
  ]
 }

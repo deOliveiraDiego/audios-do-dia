@@ -1,0 +1,92 @@
+{
+ "data": "Sábado, 19 de dezembro",
+ "chave": "2026-12-19",
+ "base": "https://pub-1d2e2752c8184bfba6214e27e9463201.r2.dev/",
+ "publicado": "2026-12-19T06:54:16-03:00",
+ "videos": [
+  {
+   "id": "devocional",
+   "rotulo": "Devocional em vídeo",
+   "tipo": "Vídeo · devocional completo",
+   "titulo": "Há lugar para nós",
+   "desc": "Com os louvores e a pregação do culto da manhã. Versículos, falas do pregador e oração acendem conforme são lidos.",
+   "h": "2026-12-19/devocional-horizontal.mp4",
+   "v": "2026-12-19/devocional-vertical.mp4"
+  },
+  {
+   "id": "podcast",
+   "rotulo": "Podcast em vídeo",
+   "tipo": "Vídeo · podcast completo",
+   "titulo": "Os chips da Nvidia no Senado americano, o \"quase um assalto\" de Lula e o plano dos EUA para Cuba",
+   "desc": "Os números, as empresas e as pessoas citadas aparecem na tela conforme a conversa anda, com o nome de quem está falando no canto.",
+   "h": "2026-12-19/podcast-horizontal.mp4",
+   "v": "2026-12-19/podcast-vertical.mp4"
+  },
+  {
+   "id": "advento",
+   "adv": true,
+   "rotulo": "Advento em vídeo",
+   "tipo": "Vídeo · Advento",
+   "titulo": "Sabedoria",
+   "desc": "Salmo, leitura, antífona e orações acendem conforme são lidos, na identidade da IPALPHA com as ilustrações do guia."
+  }
+ ],
+ "audios": [
+  {
+   "id": "devocional",
+   "tipo": "Devocional · Campus Alpha · Mateus 1.1–17",
+   "titulo": "Há lugar para nós",
+   "sub": "Parte 3 de 3 da pregação do culto da manhã, no terceiro domingo do Advento: Davi e a mulher de Urias, Roboão e Manassés, e o versículo 16, que muda o sentido da lista: Jesus nasceu, e a nossa história ganha outro nome. Com os louvores do culto e trechos na voz do pregador.",
+   "src": "2026-12-19/devocional.mp3"
+  },
+  {
+   "id": "podcast",
+   "tipo": "Podcast · IA, política e mundo",
+   "titulo": "Os chips da Nvidia no Senado americano, o \"quase um assalto\" de Lula e o plano dos EUA para Cuba",
+   "sub": "Cinco blocos de IA, quatro de política e quatro do Brasil e do mundo. Com o Lutnick depondo sobre os chips na China, o Claude Conjectures, o GPT-6.3 Astra e a criptografia, o Quick Write do Claude, o Lula contra as emendas, a verba de gabinete da Câmara, o fim do ano no STF, o plano para Cuba, o resgate do BRB, os carros chineses barrados nos EUA e o giro do mundo.",
+   "src": "2026-12-19/podcast.mp3"
+  }
+ ],
+ "advento": [
+  {
+   "id": "advento-guia-membros",
+   "botao": "Para os membros",
+   "tipo": "Advento · Versão para os membros",
+   "titulo": "O Guia de Oração do Advento (para a igreja)",
+   "sub": "Versão institucional da apresentação, para mostrar ao Pr. Guilherme e enviar aos membros: o guia, a liturgia diária e a proposta dos áudios, sem a nossa rotina.",
+   "src": "guias/advento-guia-membros.mp3",
+   "h": "guias/advento-guia-membros-horizontal.mp4",
+   "v": "guias/advento-guia-membros-vertical.mp4"
+  },
+  {
+   "id": "advento-guia",
+   "botao": "Como funciona",
+   "tipo": "Advento · Como vai funcionar",
+   "titulo": "O Guia de Oração do Advento",
+   "sub": "O que é o Advento, como o guia funciona (liturgia diária, antífonas, catecismo e exame semanal) e a nossa dinâmica de um episódio por dia até o Natal.",
+   "src": "guias/advento-guia.mp3",
+   "h": "guias/advento-guia-horizontal.mp4",
+   "v": "guias/advento-guia-vertical.mp4"
+  },
+  {
+   "id": "advento-2026-12-19",
+   "botao": "Emanuel",
+   "tipo": "Advento · Dia 21 · Sábado, 19/12",
+   "titulo": "Emanuel",
+   "sub": "Salmo 97 e Lucas 9.28–36: no monte, enquanto Jesus orava, o seu rosto se transfigurou, e da nuvem veio a voz \"Este é o meu Filho, o meu eleito; a ele ouvi\"; o salmo canta \"a luz difunde-se para o justo\". Antífona Emanuel, Heidelberg 43, Exame Semanal e orações.",
+   "src": "2026-12-19/advento.mp3",
+   "h": "2026-12-19/advento-horizontal.mp4",
+   "v": "2026-12-19/advento-vertical.mp4"
+  },
+  {
+   "id": "advento-2026-12-20",
+   "botao": "Sabedoria",
+   "tipo": "Advento · Dia 22 · Domingo, 20/12",
+   "titulo": "Sabedoria",
+   "sub": "Salmo 90 e Mateus 24.1–14: no monte das Oliveiras, Jesus diz \"vede, não vos assusteis\" e \"aquele, porém, que perseverar até o fim, esse será salvo\"; o salmo pede \"ensina-nos a contar os nossos dias\". Quarto domingo do Advento, antífona Sabedoria, Heidelberg 44 e orações.",
+   "src": "2026-12-20/advento.mp3",
+   "h": "2026-12-20/advento-horizontal.mp4",
+   "v": "2026-12-20/advento-vertical.mp4"
+  }
+ ]
+}

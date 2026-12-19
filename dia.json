@@ -1,33 +1,33 @@
 {
- "data": "Sexta, 18 de dezembro",
- "chave": "2026-12-18",
+ "data": "Sábado, 19 de dezembro",
+ "chave": "2026-12-19",
  "base": "https://pub-1d2e2752c8184bfba6214e27e9463201.r2.dev/",
- "publicado": "2026-12-18T06:37:31-03:00",
+ "publicado": "2026-12-19T06:54:16-03:00",
  "videos": [
   {
    "id": "devocional",
    "rotulo": "Devocional em vídeo",
    "tipo": "Vídeo · devocional completo",
-   "titulo": "A graça é escandalosa",
+   "titulo": "Há lugar para nós",
    "desc": "Com os louvores e a pregação do culto da manhã. Versículos, falas do pregador e oração acendem conforme são lidos.",
-   "h": "2026-12-18/devocional-horizontal.mp4",
-   "v": "2026-12-18/devocional-vertical.mp4"
+   "h": "2026-12-19/devocional-horizontal.mp4",
+   "v": "2026-12-19/devocional-vertical.mp4"
   },
   {
    "id": "podcast",
    "rotulo": "Podcast em vídeo",
    "tipo": "Vídeo · podcast completo",
-   "titulo": "Quatro estados processam as gigantes da IA, o ioiô do Deltan e a derrota de Trump no caso Epstein",
+   "titulo": "Os chips da Nvidia no Senado americano, o \"quase um assalto\" de Lula e o plano dos EUA para Cuba",
    "desc": "Os números, as empresas e as pessoas citadas aparecem na tela conforme a conversa anda, com o nome de quem está falando no canto.",
-   "h": "2026-12-18/podcast-horizontal.mp4",
-   "v": "2026-12-18/podcast-vertical.mp4"
+   "h": "2026-12-19/podcast-horizontal.mp4",
+   "v": "2026-12-19/podcast-vertical.mp4"
   },
   {
    "id": "advento",
    "adv": true,
    "rotulo": "Advento em vídeo",
    "tipo": "Vídeo · Advento",
-   "titulo": "Rei das Nações",
+   "titulo": "Sabedoria",
    "desc": "Salmo, leitura, antífona e orações acendem conforme são lidos, na identidade da IPALPHA com as ilustrações do guia."
   }
  ],
@@ -35,16 +35,16 @@
   {
    "id": "devocional",
    "tipo": "Devocional · Campus Alpha · Mateus 1.1–17",
-   "titulo": "A graça é escandalosa",
-   "sub": "Parte 2 de 3 da pregação do culto da manhã, no terceiro domingo do Advento: Jacó, o enganador, Judá e Tamar, Raabe e Rute, gente que Mateus fez questão de pôr na família de Jesus. Com os louvores do culto e trechos na voz do pregador.",
-   "src": "2026-12-18/devocional.mp3"
+   "titulo": "Há lugar para nós",
+   "sub": "Parte 3 de 3 da pregação do culto da manhã, no terceiro domingo do Advento: Davi e a mulher de Urias, Roboão e Manassés, e o versículo 16, que muda o sentido da lista: Jesus nasceu, e a nossa história ganha outro nome. Com os louvores do culto e trechos na voz do pregador.",
+   "src": "2026-12-19/devocional.mp3"
   },
   {
    "id": "podcast",
    "tipo": "Podcast · IA, política e mundo",
-   "titulo": "Quatro estados processam as gigantes da IA, o ioiô do Deltan e a derrota de Trump no caso Epstein",
-   "sub": "Cinco blocos de IA, quatro de política e quatro do Brasil e do mundo. Com o processo contra nove empresas de IA, o Gemini Titanium, o Claude que apagou as provas, a produtividade sem aumento de salário, o caso Deltan, o Orçamento de 2027, o caso Master, o veto derrubado do Epstein, a multa do TikTok, o PIB de 0,7% e o giro do mundo.",
-   "src": "2026-12-18/podcast.mp3"
+   "titulo": "Os chips da Nvidia no Senado americano, o \"quase um assalto\" de Lula e o plano dos EUA para Cuba",
+   "sub": "Cinco blocos de IA, quatro de política e quatro do Brasil e do mundo. Com o Lutnick depondo sobre os chips na China, o Claude Conjectures, o GPT-6.3 Astra e a criptografia, o Quick Write do Claude, o Lula contra as emendas, a verba de gabinete da Câmara, o fim do ano no STF, o plano para Cuba, o resgate do BRB, os carros chineses barrados nos EUA e o giro do mundo.",
+   "src": "2026-12-19/podcast.mp3"
   }
  ],
  "advento": [
@@ -69,14 +69,24 @@
    "v": "guias/advento-guia-vertical.mp4"
   },
   {
-   "id": "advento-2026-12-18",
-   "botao": "Rei das Nações",
-   "tipo": "Advento · Dia 20 · Sexta, 18/12",
-   "titulo": "Rei das Nações",
-   "sub": "Salmo 30 e Lucas 7.11–17: à porta de Naim, Jesus diz à viúva \"Não chores!\" e ao filho morto \"Jovem, eu te mando: levanta-te!\"; o salmo canta \"ao anoitecer, pode vir o choro, mas a alegria vem pela manhã\". Antífona Rei das Nações, Heidelberg 42 e orações.",
-   "src": "2026-12-18/advento.mp3",
-   "h": "2026-12-18/advento-horizontal.mp4",
-   "v": "2026-12-18/advento-vertical.mp4"
+   "id": "advento-2026-12-19",
+   "botao": "Emanuel",
+   "tipo": "Advento · Dia 21 · Sábado, 19/12",
+   "titulo": "Emanuel",
+   "sub": "Salmo 97 e Lucas 9.28–36: no monte, enquanto Jesus orava, o seu rosto se transfigurou, e da nuvem veio a voz \"Este é o meu Filho, o meu eleito; a ele ouvi\"; o salmo canta \"a luz difunde-se para o justo\". Antífona Emanuel, Heidelberg 43, Exame Semanal e orações.",
+   "src": "2026-12-19/advento.mp3",
+   "h": "2026-12-19/advento-horizontal.mp4",
+   "v": "2026-12-19/advento-vertical.mp4"
+  },
+  {
+   "id": "advento-2026-12-20",
+   "botao": "Sabedoria",
+   "tipo": "Advento · Dia 22 · Domingo, 20/12",
+   "titulo": "Sabedoria",
+   "sub": "Salmo 90 e Mateus 24.1–14: no monte das Oliveiras, Jesus diz \"vede, não vos assusteis\" e \"aquele, porém, que perseverar até o fim, esse será salvo\"; o salmo pede \"ensina-nos a contar os nossos dias\". Quarto domingo do Advento, antífona Sabedoria, Heidelberg 44 e orações.",
+   "src": "2026-12-20/advento.mp3",
+   "h": "2026-12-20/advento-horizontal.mp4",
+   "v": "2026-12-20/advento-vertical.mp4"
   }
  ]
 }

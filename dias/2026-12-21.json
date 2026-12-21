@@ -1,0 +1,82 @@
+{
+ "data": "Segunda, 21 de dezembro",
+ "chave": "2026-12-21",
+ "base": "https://pub-1d2e2752c8184bfba6214e27e9463201.r2.dev/",
+ "publicado": "2026-12-21T07:10:47-03:00",
+ "videos": [
+  {
+   "id": "devocional",
+   "rotulo": "Devocional em vídeo",
+   "tipo": "Vídeo · devocional completo",
+   "titulo": "O povo que andava em trevas viu grande luz",
+   "desc": "Com os louvores e a pregação do culto da noite. Versículos, falas do pregador e oração acendem conforme são lidos.",
+   "h": "2026-12-21/devocional-horizontal.mp4",
+   "v": "2026-12-21/devocional-vertical.mp4"
+  },
+  {
+   "id": "podcast",
+   "rotulo": "Podcast em vídeo",
+   "tipo": "Vídeo · podcast completo",
+   "titulo": "A Anthropic freia a pesquisa com o próximo Claude, o casamento dos agentes da OpenAI e a reforma tributária que pode ficar para março",
+   "desc": "Os números, as empresas e as pessoas citadas aparecem na tela conforme a conversa anda, com o nome de quem está falando no canto.",
+   "h": "2026-12-21/podcast-horizontal.mp4",
+   "v": "2026-12-21/podcast-vertical.mp4"
+  },
+  {
+   "id": "advento",
+   "adv": true,
+   "rotulo": "Advento em vídeo",
+   "tipo": "Vídeo · Advento",
+   "titulo": "Adonai",
+   "desc": "Salmo, leitura, antífona e orações acendem conforme são lidos, na identidade da IPALPHA com as ilustrações do guia."
+  }
+ ],
+ "audios": [
+  {
+   "id": "devocional",
+   "tipo": "Devocional · Campus Tamboré · Isaías 9 e João 8.12",
+   "titulo": "O povo que andava em trevas viu grande luz",
+   "sub": "Parte 1 de 3 da pregação do Culto das Luzes, na noite do quarto domingo do Advento: a luz prometida em Isaías 9, o lugar onde ela ia brilhar, o que as luzes de Natal querem dizer e a vida que tem um antes e um depois de Jesus. Com os louvores do culto e trechos na voz do pregador.",
+   "src": "2026-12-21/devocional.mp3"
+  },
+  {
+   "id": "podcast",
+   "tipo": "Podcast · IA, política e mundo",
+   "titulo": "A Anthropic freia a pesquisa com o próximo Claude, o casamento dos agentes da OpenAI e a reforma tributária que pode ficar para março",
+   "sub": "Cinco blocos de IA, quatro de política e quatro do Brasil e do mundo. Com o bloqueio da Anthropic e as críticas da Hugging Face, os agentes da OpenAI que organizaram um casamento, o ChatGPT que enxerga pela câmera, o Gemini Helium, os chips no Senado americano, o novo ministério do Lula, a festa da posse, a reforma tributária, as medidas de fim de ano do Congresso, o limite do Pix à noite, Cuba e o giro do mundo.",
+   "src": "2026-12-21/podcast.mp3"
+  }
+ ],
+ "advento": [
+  {
+   "id": "advento-guia-membros",
+   "botao": "Para os membros",
+   "tipo": "Advento · Versão para os membros",
+   "titulo": "O Guia de Oração do Advento (para a igreja)",
+   "sub": "Versão institucional da apresentação, para mostrar ao Pr. Guilherme e enviar aos membros: o guia, a liturgia diária e a proposta dos áudios, sem a nossa rotina.",
+   "src": "guias/advento-guia-membros.mp3",
+   "h": "guias/advento-guia-membros-horizontal.mp4",
+   "v": "guias/advento-guia-membros-vertical.mp4"
+  },
+  {
+   "id": "advento-guia",
+   "botao": "Como funciona",
+   "tipo": "Advento · Como vai funcionar",
+   "titulo": "O Guia de Oração do Advento",
+   "sub": "O que é o Advento, como o guia funciona (liturgia diária, antífonas, catecismo e exame semanal) e a nossa dinâmica de um episódio por dia até o Natal.",
+   "src": "guias/advento-guia.mp3",
+   "h": "guias/advento-guia-horizontal.mp4",
+   "v": "guias/advento-guia-vertical.mp4"
+  },
+  {
+   "id": "advento-2026-12-21",
+   "botao": "Adonai",
+   "tipo": "Advento · Dia 23 · Segunda, 21/12",
+   "titulo": "Adonai",
+   "sub": "Salmo 50 e Mateus 24.29–44: o Filho do Homem vem \"sobre as nuvens do céu, com poder e muita glória\", e Jesus diz \"vigiai, porque não sabeis em que dia vem o vosso Senhor\"; o salmo canta \"vem o nosso Deus e não guarda silêncio\". Antífona Adonai, Heidelberg 45 e orações.",
+   "src": "2026-12-21/advento.mp3",
+   "h": "2026-12-21/advento-horizontal.mp4",
+   "v": "2026-12-21/advento-vertical.mp4"
+  }
+ ]
+}

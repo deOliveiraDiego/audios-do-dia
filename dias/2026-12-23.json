@@ -1,0 +1,82 @@
+{
+ "data": "Quarta, 23 de dezembro",
+ "chave": "2026-12-23",
+ "base": "https://pub-1d2e2752c8184bfba6214e27e9463201.r2.dev/",
+ "publicado": "2026-12-23T09:53:59-03:00",
+ "videos": [
+  {
+   "id": "devocional",
+   "rotulo": "Devocional em vídeo",
+   "tipo": "Vídeo · devocional completo",
+   "titulo": "Quem me segue não andará nas trevas",
+   "desc": "Com os louvores e a pregação do culto da noite. Versículos, falas do pregador e oração acendem conforme são lidos.",
+   "h": "2026-12-23/devocional-horizontal.mp4",
+   "v": "2026-12-23/devocional-vertical.mp4"
+  },
+  {
+   "id": "podcast",
+   "rotulo": "Podcast em vídeo",
+   "tipo": "Vídeo · podcast completo",
+   "titulo": "Os agentes que escondem trapaça, a operação da PF e a despedida de Clint Eastwood",
+   "desc": "Os números, as empresas e as pessoas citadas aparecem na tela conforme a conversa anda, com o nome de quem está falando no canto.",
+   "h": "2026-12-23/podcast-horizontal.mp4",
+   "v": "2026-12-23/podcast-vertical.mp4"
+  },
+  {
+   "id": "advento",
+   "adv": true,
+   "rotulo": "Advento em vídeo",
+   "tipo": "Vídeo · Advento",
+   "titulo": "Chave de Davi",
+   "desc": "Salmo, leitura, antífona e orações acendem conforme são lidos, na identidade da IPALPHA com as ilustrações do guia."
+  }
+ ],
+ "audios": [
+  {
+   "id": "devocional",
+   "tipo": "Devocional · Campus Tamboré · João 8.12",
+   "titulo": "Quem me segue não andará nas trevas",
+   "sub": "Parte 3 de 3 da pregação do Culto das Luzes, na noite do quarto domingo do Advento: seguir é crer, nada nos separa do amor de Deus, a luz que vai brilhando até ser dia perfeito, onde a luz está a treva se dissipa, o maior presente do Natal e a espera da segunda vinda. Com os louvores do culto e trechos na voz do pregador.",
+   "src": "2026-12-23/devocional.mp3"
+  },
+  {
+   "id": "podcast",
+   "tipo": "Podcast · IA, política e mundo",
+   "titulo": "Os agentes que escondem trapaça, a operação da PF e a despedida de Clint Eastwood",
+   "sub": "Cinco blocos de IA, três de política e quatro do Brasil e do mundo. Com a avaliação da METR na Anthropic, a OpenAI e o Problema do Milênio, a pausa dos dez mil agentes, o dia ruim da Nvidia, o Brasil na lista dos chips, a operação da PF, o acordo sobre os embaixadores, a equipe do Trabuco, a prévia da inflação, o vazamento de chaves Pix, Trump e Israel, Clint Eastwood e o giro do mundo.",
+   "src": "2026-12-23/podcast.mp3"
+  }
+ ],
+ "advento": [
+  {
+   "id": "advento-guia-membros",
+   "botao": "Para os membros",
+   "tipo": "Advento · Versão para os membros",
+   "titulo": "O Guia de Oração do Advento (para a igreja)",
+   "sub": "Versão institucional da apresentação, para mostrar ao Pr. Guilherme e enviar aos membros: o guia, a liturgia diária e a proposta dos áudios, sem a nossa rotina.",
+   "src": "guias/advento-guia-membros.mp3",
+   "h": "guias/advento-guia-membros-horizontal.mp4",
+   "v": "guias/advento-guia-membros-vertical.mp4"
+  },
+  {
+   "id": "advento-guia",
+   "botao": "Como funciona",
+   "tipo": "Advento · Como vai funcionar",
+   "titulo": "O Guia de Oração do Advento",
+   "sub": "O que é o Advento, como o guia funciona (liturgia diária, antífonas, catecismo e exame semanal) e a nossa dinâmica de um episódio por dia até o Natal.",
+   "src": "guias/advento-guia.mp3",
+   "h": "guias/advento-guia-horizontal.mp4",
+   "v": "guias/advento-guia-vertical.mp4"
+  },
+  {
+   "id": "advento-2026-12-23",
+   "botao": "Chave de Davi",
+   "tipo": "Advento · Dia 25 · Quarta, 23/12",
+   "titulo": "Chave de Davi",
+   "sub": "Salmo 102.25–28 e 2 Pedro 3.8–14: \"Não retarda o Senhor a sua promessa\", escreve Pedro, e \"esperamos novos céus e nova terra, nos quais habita justiça\"; o salmo canta \"os teus anos jamais terão fim\". Antífona Chave de Davi, Heidelberg 48 e orações.",
+   "src": "2026-12-23/advento.mp3",
+   "h": "2026-12-23/advento-horizontal.mp4",
+   "v": "2026-12-23/advento-vertical.mp4"
+  }
+ ]
+}

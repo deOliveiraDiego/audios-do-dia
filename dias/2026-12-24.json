@@ -1,0 +1,82 @@
+{
+ "data": "Quinta, 24 de dezembro",
+ "chave": "2026-12-24",
+ "base": "https://pub-1d2e2752c8184bfba6214e27e9463201.r2.dev/",
+ "publicado": "2026-12-24T06:48:31-03:00",
+ "videos": [
+  {
+   "id": "devocional",
+   "rotulo": "Devocional em vídeo",
+   "tipo": "Vídeo · devocional completo",
+   "titulo": "A esperança chegou",
+   "desc": "Com os louvores e a pregação do culto da manhã. Versículos, falas do pregador e oração acendem conforme são lidos.",
+   "h": "2026-12-24/devocional-horizontal.mp4",
+   "v": "2026-12-24/devocional-vertical.mp4"
+  },
+  {
+   "id": "podcast",
+   "rotulo": "Podcast em vídeo",
+   "tipo": "Vídeo · podcast completo",
+   "titulo": "A trégua de Natal, os dezoito ministros e a ceia de quase quarenta graus",
+   "desc": "Os números, as empresas e as pessoas citadas aparecem na tela conforme a conversa anda, com o nome de quem está falando no canto.",
+   "h": "2026-12-24/podcast-horizontal.mp4",
+   "v": "2026-12-24/podcast-vertical.mp4"
+  },
+  {
+   "id": "advento",
+   "adv": true,
+   "rotulo": "Advento em vídeo",
+   "tipo": "Vídeo · Advento",
+   "titulo": "Sol Nascente",
+   "desc": "Salmo, leitura, antífona e orações acendem conforme são lidos, na identidade da IPALPHA com as ilustrações do guia."
+  }
+ ],
+ "audios": [
+  {
+   "id": "devocional",
+   "tipo": "Devocional · Campus Alpha · Mateus 1 e 2",
+   "titulo": "A esperança chegou",
+   "sub": "Parte 1 de 3 da mensagem do culto da manhã, na cantata de Natal do quarto domingo do Advento: só há Natal porque temos Jesus, as luzes que precisam levar a ele, José e Maria diante de uma decisão, os magos, Herodes e o outro caminho. Com os louvores do coral e trechos na voz do pregador.",
+   "src": "2026-12-24/devocional.mp3"
+  },
+  {
+   "id": "podcast",
+   "tipo": "Podcast · IA, política e mundo",
+   "titulo": "A trégua de Natal, os dezoito ministros e a ceia de quase quarenta graus",
+   "sub": "Cinco blocos de IA, quatro de política e quatro do Brasil e do mundo. Com os ataques a bancos europeus, a vaga de quem está começando, a conta que não fecha dos aplicativos de IA, o treino do Claude, os espiões e os laboratórios, o novo ministério, a equipe do Trabuco, a operação em Brasília, o indulto, o calor do El Niño, a pausa na Ucrânia, Estados Unidos e China, o que muda no bolso e o giro do mundo.",
+   "src": "2026-12-24/podcast.mp3"
+  }
+ ],
+ "advento": [
+  {
+   "id": "advento-guia-membros",
+   "botao": "Para os membros",
+   "tipo": "Advento · Versão para os membros",
+   "titulo": "O Guia de Oração do Advento (para a igreja)",
+   "sub": "Versão institucional da apresentação, para mostrar ao Pr. Guilherme e enviar aos membros: o guia, a liturgia diária e a proposta dos áudios, sem a nossa rotina.",
+   "src": "guias/advento-guia-membros.mp3",
+   "h": "guias/advento-guia-membros-horizontal.mp4",
+   "v": "guias/advento-guia-membros-vertical.mp4"
+  },
+  {
+   "id": "advento-guia",
+   "botao": "Como funciona",
+   "tipo": "Advento · Como vai funcionar",
+   "titulo": "O Guia de Oração do Advento",
+   "sub": "O que é o Advento, como o guia funciona (liturgia diária, antífonas, catecismo e exame semanal) e a nossa dinâmica de um episódio por dia até o Natal.",
+   "src": "guias/advento-guia.mp3",
+   "h": "guias/advento-guia-horizontal.mp4",
+   "v": "guias/advento-guia-vertical.mp4"
+  },
+  {
+   "id": "advento-2026-12-24",
+   "botao": "Sol Nascente",
+   "tipo": "Advento · Dia 26 · Quinta, 24/12",
+   "titulo": "Sol Nascente",
+   "sub": "Salmo 150, Mateus 25.1–13 e Apocalipse 21.1–7; 22.12–13: na véspera de Natal, \"Eis o noivo! Saí ao seu encontro!\" e \"Eis que faço novas todas as coisas\". Antífona Sol Nascente, Breve Catecismo de Westminster 20 e orações.",
+   "src": "2026-12-24/advento.mp3",
+   "h": "2026-12-24/advento-horizontal.mp4",
+   "v": "2026-12-24/advento-vertical.mp4"
+  }
+ ]
+}

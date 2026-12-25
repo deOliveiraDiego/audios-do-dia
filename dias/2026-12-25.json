@@ -1,0 +1,82 @@
+{
+ "data": "Sexta, 25 de dezembro",
+ "chave": "2026-12-25",
+ "base": "https://pub-1d2e2752c8184bfba6214e27e9463201.r2.dev/",
+ "publicado": "2026-12-25T06:46:58-03:00",
+ "videos": [
+  {
+   "id": "devocional",
+   "rotulo": "Devocional em vídeo",
+   "tipo": "Vídeo · devocional completo",
+   "titulo": "A minha alma engrandece ao Senhor",
+   "desc": "Com os louvores e a pregação do culto da manhã. Versículos, falas do pregador e oração acendem conforme são lidos.",
+   "h": "2026-12-25/devocional-horizontal.mp4",
+   "v": "2026-12-25/devocional-vertical.mp4"
+  },
+  {
+   "id": "podcast",
+   "rotulo": "Podcast em vídeo",
+   "tipo": "Vídeo · podcast completo",
+   "titulo": "Os óculos proibidos, a trégua que termina hoje e a manhã de Natal",
+   "desc": "Os números, as empresas e as pessoas citadas aparecem na tela conforme a conversa anda, com o nome de quem está falando no canto.",
+   "h": "2026-12-25/podcast-horizontal.mp4",
+   "v": "2026-12-25/podcast-vertical.mp4"
+  },
+  {
+   "id": "advento",
+   "adv": true,
+   "rotulo": "Advento em vídeo",
+   "tipo": "Vídeo · Advento",
+   "titulo": "Sol Nascente",
+   "desc": "Salmo, leitura, antífona e orações acendem conforme são lidos, na identidade da IPALPHA com as ilustrações do guia."
+  }
+ ],
+ "audios": [
+  {
+   "id": "devocional",
+   "tipo": "Devocional · Campus Alpha · Lucas 1.46–55",
+   "titulo": "A minha alma engrandece ao Senhor",
+   "sub": "Parte 2 de 3 da mensagem do culto da manhã, na cantata de Natal do quarto domingo do Advento: correr do mal, a canção de Maria em Lucas 1, a alegria apoiada no Deus em quem ela cria e o Emanuel, que não precisa de um ambiente perfeito para estar conosco. Com os louvores do coral e trechos na voz do pregador.",
+   "src": "2026-12-25/devocional.mp3"
+  },
+  {
+   "id": "podcast",
+   "tipo": "Podcast · IA, política e mundo",
+   "titulo": "Os óculos proibidos, a trégua que termina hoje e a manhã de Natal",
+   "sub": "Cinco blocos de IA, quatro de política e quatro do Brasil e do mundo. Com os óculos da Meta na Holanda, a lei dos chips, os ataques hackers, a empresa paralela da Anthropic, a firma que proibiu o trabalho, o pronunciamento do Lula, o caso Master, o socorro ao BRB, a bancada cristã, a trégua na Ucrânia, o recorde nos aeroportos, os três milhões de carros, o novo calendário do Bolsa Família e o giro do mundo.",
+   "src": "2026-12-25/podcast.mp3"
+  }
+ ],
+ "advento": [
+  {
+   "id": "advento-guia-membros",
+   "botao": "Para os membros",
+   "tipo": "Advento · Versão para os membros",
+   "titulo": "O Guia de Oração do Advento (para a igreja)",
+   "sub": "Versão institucional da apresentação, para mostrar ao Pr. Guilherme e enviar aos membros: o guia, a liturgia diária e a proposta dos áudios, sem a nossa rotina.",
+   "src": "guias/advento-guia-membros.mp3",
+   "h": "guias/advento-guia-membros-horizontal.mp4",
+   "v": "guias/advento-guia-membros-vertical.mp4"
+  },
+  {
+   "id": "advento-guia",
+   "botao": "Como funciona",
+   "tipo": "Advento · Como vai funcionar",
+   "titulo": "O Guia de Oração do Advento",
+   "sub": "O que é o Advento, como o guia funciona (liturgia diária, antífonas, catecismo e exame semanal) e a nossa dinâmica de um episódio por dia até o Natal.",
+   "src": "guias/advento-guia.mp3",
+   "h": "guias/advento-guia-horizontal.mp4",
+   "v": "guias/advento-guia-vertical.mp4"
+  },
+  {
+   "id": "advento-2026-12-25",
+   "botao": "Sol Nascente",
+   "tipo": "Advento · Dia 27 · Sexta, 25/12",
+   "titulo": "Sol Nascente",
+   "sub": "Salmo 98 e Colossenses 1.15–23: no Dia de Natal, \"todos os confins da terra viram a salvação do nosso Deus\", e Cristo é \"a imagem do Deus invisível\". Antífona Sol Nascente, Breve Catecismo de Westminster 21 e orações.",
+   "src": "2026-12-25/advento.mp3",
+   "h": "2026-12-25/advento-horizontal.mp4",
+   "v": "2026-12-25/advento-vertical.mp4"
+  }
+ ]
+}

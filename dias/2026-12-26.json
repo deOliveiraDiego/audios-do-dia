@@ -1,0 +1,43 @@
+{
+ "data": "Sábado, 26 de dezembro",
+ "chave": "2026-12-26",
+ "base": "https://pub-1d2e2752c8184bfba6214e27e9463201.r2.dev/",
+ "publicado": "2026-12-26T06:48:52-03:00",
+ "videos": [
+  {
+   "id": "devocional",
+   "rotulo": "Devocional em vídeo",
+   "tipo": "Vídeo · devocional completo",
+   "titulo": "O que importa é que ele veio",
+   "desc": "Com os louvores e a pregação do culto da manhã. Versículos, falas do pregador e oração acendem conforme são lidos.",
+   "h": "2026-12-26/devocional-horizontal.mp4",
+   "v": "2026-12-26/devocional-vertical.mp4"
+  },
+  {
+   "id": "podcast",
+   "rotulo": "Podcast em vídeo",
+   "tipo": "Vídeo · podcast completo",
+   "titulo": "Kiev atacada depois da trégua, o teste dos agentes de IA e a troca do presente",
+   "desc": "Os números, as empresas e as pessoas citadas aparecem na tela conforme a conversa anda, com o nome de quem está falando no canto.",
+   "h": "2026-12-26/podcast-horizontal.mp4",
+   "v": "2026-12-26/podcast-vertical.mp4"
+  }
+ ],
+ "audios": [
+  {
+   "id": "devocional",
+   "tipo": "Devocional · Campus Alpha · Lucas 2.28–30",
+   "titulo": "O que importa é que ele veio",
+   "sub": "Parte 3 de 3 da mensagem do culto da manhã, na cantata de Natal do quarto domingo do Advento: Deus não esperou o mundo ficar em ordem, não tenha medo do amanhã, o extraordinário nos dias ordinários, Simeão com o menino nos braços e o convite para receber o presente. Com os louvores do coral e trechos na voz do pregador.",
+   "src": "2026-12-26/devocional.mp3"
+  },
+  {
+   "id": "podcast",
+   "tipo": "Podcast · IA, política e mundo",
+   "titulo": "Kiev atacada depois da trégua, o teste dos agentes de IA e a troca do presente",
+   "sub": "Cinco blocos de IA, quatro de política e cinco do Brasil e do mundo. Com o teste do Google DeepMind, o rei e o papa falando de IA, a corrida dos carros sem motorista, a conta da Meta com notícias, as vagas dos data centers, o Fachin e o caso Master, o espaço do PT no ministério, a nota do Congresso, o perdão das dívidas do MEI, o fim da trégua na Ucrânia, as enchentes, a nova variante da covid, a troca de presentes, o preço do tomate e o giro do mundo.",
+   "src": "2026-12-26/podcast.mp3"
+  }
+ ],
+ "advento": []
+}

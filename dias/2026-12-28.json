@@ -1,0 +1,43 @@
+{
+ "data": "Segunda, 28 de dezembro",
+ "chave": "2026-12-28",
+ "base": "https://pub-1d2e2752c8184bfba6214e27e9463201.r2.dev/",
+ "publicado": "2026-12-28T06:56:21-03:00",
+ "videos": [
+  {
+   "id": "devocional",
+   "rotulo": "Devocional em vídeo",
+   "tipo": "Vídeo · devocional completo",
+   "titulo": "Ana e o que é uma vida boa",
+   "desc": "Com os louvores e a pregação do culto da noite. Versículos, falas do pregador e oração acendem conforme são lidos.",
+   "h": "2026-12-28/devocional-horizontal.mp4",
+   "v": "2026-12-28/devocional-vertical.mp4"
+  },
+  {
+   "id": "podcast",
+   "rotulo": "Podcast em vídeo",
+   "tipo": "Vídeo · podcast completo",
+   "titulo": "Trump anuncia ataque a Cuba, a nova trava do Gemini e os nomes de bebê do ano",
+   "desc": "Os números, as empresas e as pessoas citadas aparecem na tela conforme a conversa anda, com o nome de quem está falando no canto.",
+   "h": "2026-12-28/podcast-horizontal.mp4",
+   "v": "2026-12-28/podcast-vertical.mp4"
+  }
+ ],
+ "audios": [
+  {
+   "id": "devocional",
+   "tipo": "Devocional · Campus Tamboré · Lucas 2.36–38",
+   "titulo": "Ana e o que é uma vida boa",
+   "sub": "Parte 1 de 3 da pregação do culto da noite, no último domingo do ano: a pergunta sobre a vida boa, a história de Ana, a viúva que não deixava o templo, e a primeira lição dela, a perseverança. Com os louvores do culto e trechos na voz do pregador.",
+   "src": "2026-12-28/devocional.mp3"
+  },
+  {
+   "id": "podcast",
+   "tipo": "Podcast · IA, política e mundo",
+   "titulo": "Trump anuncia ataque a Cuba, a nova trava do Gemini e os nomes de bebê do ano",
+   "sub": "Abre com o ataque militar que o Trump anunciou contra Cuba nesta madrugada. Depois, a trava de criptografia do Gemini, a lei dos chips, a prova da OpenAI e a \"obesidade cognitiva\", o prazo do Fachin no caso Master, o Kassab no ministério, a segurança da posse, o imposto do pecado, a volta da jogadora Lelê Villar, o calor e o cuidado com a pele, os nomes de bebê mais escolhidos e o giro do mundo.",
+   "src": "2026-12-28/podcast.mp3"
+  }
+ ],
+ "advento": []
+}

@@ -1,0 +1,43 @@
+{
+ "data": "Terça, 29 de dezembro",
+ "chave": "2026-12-29",
+ "base": "https://pub-1d2e2752c8184bfba6214e27e9463201.r2.dev/",
+ "publicado": "2026-12-29T06:38:30-03:00",
+ "videos": [
+  {
+   "id": "devocional",
+   "rotulo": "Devocional em vídeo",
+   "tipo": "Vídeo · devocional completo",
+   "titulo": "Uma vida boa é uma vida de adoração",
+   "desc": "Com os louvores e a pregação do culto da noite. Versículos, falas do pregador e oração acendem conforme são lidos.",
+   "h": "2026-12-29/devocional-horizontal.mp4",
+   "v": "2026-12-29/devocional-vertical.mp4"
+  },
+  {
+   "id": "podcast",
+   "rotulo": "Podcast em vídeo",
+   "tipo": "Vídeo · podcast completo",
+   "titulo": "Cuba rompe com os EUA, o teste escondido no Claude e a licença maior para os pais",
+   "desc": "Os números, as empresas e as pessoas citadas aparecem na tela conforme a conversa anda, com o nome de quem está falando no canto.",
+   "h": "2026-12-29/podcast-horizontal.mp4",
+   "v": "2026-12-29/podcast-vertical.mp4"
+  }
+ ],
+ "audios": [
+  {
+   "id": "devocional",
+   "tipo": "Devocional · Campus Tamboré · Lucas 2.36–38",
+   "titulo": "Uma vida boa é uma vida de adoração",
+   "sub": "Parte 2 de 3 da pregação do culto da noite: o templo que agora é o corpo de Cristo, o jejum e a oração de Ana, a adoração do domingo e a da semana, como as duas batidas do coração, e o tempo que a gente diz que não tem para orar. Com os louvores do culto e trechos na voz do pregador.",
+   "src": "2026-12-29/devocional.mp3"
+  },
+  {
+   "id": "podcast",
+   "tipo": "Podcast · IA, política e mundo",
+   "titulo": "Cuba rompe com os EUA, o teste escondido no Claude e a licença maior para os pais",
+   "sub": "Abre com o dia seguinte ao ataque a Cuba e a reunião da ONU. Depois, o teste secreto da Anthropic, os apps feitos pelo ChatGPT no iPhone, as vagas de quem programa e quem paga pelo erro de um agente de IA, a carta do Lula, a proposta do Fachin contra a guerra de liminares, a visita negada ao Bolsonaro, a licença-paternidade de dez dias, o recorde de dívidas e o empréstimo no Pix, a São Silvestre mais cedo, o pedido de desculpas do Putin, a multa pelo celular e o giro do mundo, com o cachorro do papa.",
+   "src": "2026-12-29/podcast.mp3"
+  }
+ ],
+ "advento": []
+}

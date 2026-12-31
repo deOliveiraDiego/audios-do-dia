@@ -1,42 +1,42 @@
 {
- "data": "Quarta, 30 de dezembro",
- "chave": "2026-12-30",
+ "data": "Quinta, 31 de dezembro",
+ "chave": "2026-12-31",
  "base": "https://pub-1d2e2752c8184bfba6214e27e9463201.r2.dev/",
- "publicado": "2026-12-30T06:34:18-03:00",
+ "publicado": "2026-12-31T06:45:25-03:00",
  "videos": [
   {
    "id": "devocional",
    "rotulo": "Devocional em vídeo",
    "tipo": "Vídeo · devocional completo",
-   "titulo": "A gente só fala do que ama",
-   "desc": "Com os louvores e a pregação do culto da noite. Versículos, falas do pregador e oração acendem conforme são lidos.",
-   "h": "2026-12-30/devocional-horizontal.mp4",
-   "v": "2026-12-30/devocional-vertical.mp4"
+   "titulo": "Planejar não é pecado",
+   "desc": "Com os louvores e a pregação do culto da manhã. Versículos, falas do pregador e oração acendem conforme são lidos.",
+   "h": "2026-12-31/devocional-horizontal.mp4",
+   "v": "2026-12-31/devocional-vertical.mp4"
   },
   {
    "id": "podcast",
    "rotulo": "Podcast em vídeo",
    "tipo": "Vídeo · podcast completo",
-   "titulo": "A ONU não vota sobre Cuba, o roubo de código do Gemini e a troca no Banco do Brasil",
+   "titulo": "Lula fecha o ministério sem Marina, a demissão por IA na Califórnia e o balanço da economia",
    "desc": "Os números, as empresas e as pessoas citadas aparecem na tela conforme a conversa anda, com o nome de quem está falando no canto.",
-   "h": "2026-12-30/podcast-horizontal.mp4",
-   "v": "2026-12-30/podcast-vertical.mp4"
+   "h": "2026-12-31/podcast-horizontal.mp4",
+   "v": "2026-12-31/podcast-vertical.mp4"
   }
  ],
  "audios": [
   {
    "id": "devocional",
-   "tipo": "Devocional · Campus Tamboré · Lucas 2.36–38",
-   "titulo": "A gente só fala do que ama",
-   "sub": "Parte 3 de 3 da pregação do culto da noite: Ana viu o menino e saiu contando para todo mundo. O testemunho, a diferença entre desejo e esperança e o dia em que veremos Jesus face a face. Com os louvores do culto e trechos na voz do pregador.",
-   "src": "2026-12-30/devocional.mp3"
+   "tipo": "Devocional · Campus Alpha · Provérbios 16.1–3",
+   "titulo": "Planejar não é pecado",
+   "sub": "Parte 1 de 3 da pregação do culto da manhã, no último domingo do ano: Provérbios 16.1, os planos do coração, a vida que não se controla e a primeira verdade para 2027, Deus é soberano sobre todos os nossos planos. Com os louvores do culto e trechos na voz do pregador.",
+   "src": "2026-12-31/devocional.mp3"
   },
   {
    "id": "podcast",
    "tipo": "Podcast · IA, política e mundo",
-   "titulo": "A ONU não vota sobre Cuba, o roubo de código do Gemini e a troca no Banco do Brasil",
-   "sub": "Abre com as três horas de reunião da ONU sem votação e as apostas suspeitas no ataque a Cuba. Depois, o hacker que copiou código do Gemini, os agentes de IA que se atrapalham com um link quebrado, os chefes da IA no Congresso americano, o áudio vazado na Meta, a IA que vê inflamação no coração, a \"ficção\" segundo o Brasil, a troca no Banco do Brasil, o espião russo, a IA paga com verba do Senado, o menor desemprego da série, as mudanças do MEI e o prazo do PIS, o mito do sal na pressão baixa, a trégua de Ano-Novo na Ucrânia e o giro do mundo, com internet na Lua.",
-   "src": "2026-12-30/podcast.mp3"
+   "titulo": "Lula fecha o ministério sem Marina, a demissão por IA na Califórnia e o balanço da economia",
+   "sub": "Abre com os 41 ministérios do novo governo e a resposta da Marina Silva. Depois, a lei da Califórnia sobre demissões por causa da IA, as vagas que somem para recém-formados, a OpenAI de olho na bolsa, a prova de matemática sem assinatura, a pena mantida do Bolsonaro, a posse no dia 5, o alerta de desaparecidos no celular e a cota brasileira no streaming, o dólar e a dívida no fim do ano, Cuba três dias depois do ataque, os carros chineses proibidos nos Estados Unidos, o luto pelo goleiro Diógenes e o giro, com os 130 anos do Teatro Amazonas e a origem da palavra Réveillon.",
+   "src": "2026-12-31/podcast.mp3"
   }
  ],
  "advento": []

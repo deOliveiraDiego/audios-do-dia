@@ -1,0 +1,43 @@
+{
+ "data": "Sexta, 1 de janeiro",
+ "chave": "2027-01-01",
+ "base": "https://pub-1d2e2752c8184bfba6214e27e9463201.r2.dev/",
+ "publicado": "2027-01-01T06:31:54-03:00",
+ "videos": [
+  {
+   "id": "devocional",
+   "rotulo": "Devocional em vídeo",
+   "tipo": "Vídeo · devocional completo",
+   "titulo": "O que está por trás dos planos",
+   "desc": "Com os louvores e a pregação do culto da manhã. Versículos, falas do pregador e oração acendem conforme são lidos.",
+   "h": "2027-01-01/devocional-horizontal.mp4",
+   "v": "2027-01-01/devocional-vertical.mp4"
+  },
+  {
+   "id": "podcast",
+   "rotulo": "Podcast em vídeo",
+   "tipo": "Vídeo · podcast completo",
+   "titulo": "O que muda hoje no seu bolso, o Grok treinado com a IA da rival e a virada em Havana",
+   "desc": "Os números, as empresas e as pessoas citadas aparecem na tela conforme a conversa anda, com o nome de quem está falando no canto.",
+   "h": "2027-01-01/podcast-horizontal.mp4",
+   "v": "2027-01-01/podcast-vertical.mp4"
+  }
+ ],
+ "audios": [
+  {
+   "id": "devocional",
+   "tipo": "Devocional · Campus Alpha · Provérbios 16.1–3",
+   "titulo": "O que está por trás dos planos",
+   "sub": "Parte 2 de 3 da pregação do culto da manhã: Provérbios 16.2, o Senhor pesa o espírito. As motivações do coração, três perguntas para a lista do ano novo e a oração de Davi no Salmo 139. Com os louvores do culto e trechos na voz do pregador.",
+   "src": "2027-01-01/devocional.mp3"
+  },
+  {
+   "id": "podcast",
+   "tipo": "Podcast · IA, política e mundo",
+   "titulo": "O que muda hoje no seu bolso, o Grok treinado com a IA da rival e a virada em Havana",
+   "sub": "Abre com o salário mínimo de R$ 1.743, a regra da aposentadoria e o desconto da gasolina. Depois, o Grok treinado com a IA da Anthropic, os agentes que rendem mais sem chefe, a IA de saúde da Amazon que falou demais, a ferramenta de ataque Artex, a proposta do Fux para o Supremo, o tratamento da Gleisi, a disputa no Senado, os blindados em Havana, os navios em Ormuz, o desabamento em Salvador e a emergência em Porto Alegre, e o giro, com a Mega da Virada, a São Silvestre e os voos que pousam ontem.",
+   "src": "2027-01-01/podcast.mp3"
+  }
+ ],
+ "advento": []
+}
